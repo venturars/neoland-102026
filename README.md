@@ -112,6 +112,10 @@ Self-RAG simplificado sobre 26 apuntes de Fórmula 1. `llama3.2`, en local, clas
 
 - [README](exercises/self-rag/README.md): corpus, entorno y el notebook.
 
+## Demo de Auth0
+
+Aplicación local para recorrer el registro, el inicio de sesión y la validación de un access token en una API protegida. Está en [exercises/demo-auth0](exercises/demo-auth0/README.md).
+
 ## El resto del repositorio
 
 `exercises/halloween/`, `exercises/pomodoro/` y `exercises/poema.md` son ejercicios sueltos. No definen cómo trabaja el agente. Las presentaciones de cada persona están en `staff/<tu-carpeta>/README.md`.
