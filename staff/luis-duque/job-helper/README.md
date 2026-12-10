@@ -3,6 +3,7 @@
 Ayuda personal para la búsqueda de empleo: shortlist diaria de ofertas de LinkedIn con puntuación determinista, memoria semántica y Telegram opcionales, y borradores de CV y carta con Ollama chat. No envía candidaturas. Lo habitual es `notebooks/daily_shortlist.ipynb`; también hay CLIs en `job_helper.bootstrap`.
 
 Video Youtube: https://www.youtube.com/watch?v=YxmxtCgx5HQ
+GitHub: https://github.com/Papushy/job-helper/tree/staging
 
 ## Requisitos
 
