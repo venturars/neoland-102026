@@ -4,6 +4,11 @@ Ayuda personal y local para buscar empleo. Cada día propone una lista corta, de
 
 Repositorio: [RaulSantamaria1994/job-helper](https://github.com/RaulSantamaria1994/job-helper).
 
+## Vídeos
+
+- [Lanzamiento](https://youtu.be/2PoHtJfAnXs): arranque del proyecto y obtención de la shortlist diaria.
+- [CV y cover letter](https://youtu.be/-ZA6R_i6mlU): adaptación del CV y de la cover letter a las ofertas elegidas.
+
 ## Problema que resuelve
 
 Buscar trabajo en LinkedIn consume horas: leer ofertas que no encajan, descartar a mano las que piden otro idioma o otra seniority y reescribir el CV para cada candidatura. job-helper automatiza la lectura y el filtrado, puntúa el encaje con reglas explícitas y deja un borrador de CV y de carta por oferta. La persona decide y envía.
