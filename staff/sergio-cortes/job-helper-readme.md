@@ -56,7 +56,7 @@ mkdir -p config
 cp templates/profile.example.md config/profile.md
 cp templates/criteria.example.yaml config/criteria.yaml
 scripts/start-chrome.sh
-uv run job-helper
+uv run jupyter lab
 ```
 
 Antes de lanzar el día, inicia sesión en LinkedIn a mano en la ventana de Chrome que abre `scripts/start-chrome.sh`, con la interfaz en inglés. La puesta en marcha completa está en el [README del proyecto](https://github.com/sergiocortessat/job-helper/blob/staging/README.md).
