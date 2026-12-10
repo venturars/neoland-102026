@@ -7,6 +7,7 @@ No hay comando CLI empaquetado: el uso habitual es el notebook Jupyter o llamada
 
 ## Enlaces
 Youtube: https://www.youtube.com/watch?v=ZoIhChXLYHE
+Repositorio: https://github.com/Esther-ps/Job-Helper
 
 ## Qué problema resuelve
 
@@ -34,7 +35,6 @@ El resultado de cada pasada es una lista corta, ordenada por encaje, con detalle
 | Persistencia | SQLite obligatorio para estado; Mem0 + Qdrant opcionales como memoria auxiliar. |
 | Interfaz Jupyter | Notebook `notebooks/daily_shortlist.ipynb`: comprobación de entorno, modos prueba/habitual, tarjetas visuales y resumen de la selección. |
 
-Detalle de capas y módulos: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## Tecnologías
 
@@ -192,7 +192,7 @@ Job-Helper **no está afiliado ni avalado por LinkedIn**. La automatización usa
 
 1. Copia `profile.example.md` → `profile.md` y edítalo con tu información.
 2. Ajusta `criteria.yaml` a tus búsquedas.
-3. **Primer acceso a LinkedIn:** inicia sesión a mano con el perfil dedicado de Chrome (ver [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), sesión de navegador).
+3. **Primer acceso a LinkedIn:** inicia sesión a mano con el perfil dedicado de Chrome 
 4. Ejecuta el flujo con el modo por defecto (`linkedin`). Si usas Groq o Mem0, carga `.env` con `--env-file`:
 
 ```powershell
@@ -227,7 +227,6 @@ Si Mem0 no puede arrancar, la aplicación usa memoria nula y sigue con SQLite. D
 - **LinkedIn:** automatización con tu sesión; **no** implica autorización del portal. El parser HTML **no está verificado** contra el sitio en producción (solo fixtures de prueba).
 - **Decisión humana:** la herramienta no envía candidaturas ni decide por terceros.
 
-Más detalle: [docs/security.md](docs/security.md), [docs/dpia.md](docs/dpia.md), [docs/ai-act.md](docs/ai-act.md).
 
 ## Resolución de problemas frecuentes
 
@@ -253,15 +252,3 @@ uv run ruff check
 uv run ruff format --check
 uv run lint-imports
 ```
-
-## Documentación técnica
-
-| Documento | Contenido |
-| --- | --- |
-| [docs/CONSTITUTION.md](docs/CONSTITUTION.md) | Objetivo, alcance y principios |
-| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Capas, flujo de selección diaria, puntuación, Chrome, fronteras |
-| [docs/system-card.md](docs/system-card.md) | Ficha del sistema y límites de uso |
-| [docs/security.md](docs/security.md) | Activos, amenazas y mitigaciones |
-| [docs/dpia.md](docs/dpia.md) | Evaluación orientativa de privacidad (RGPD) |
-| [docs/ai-act.md](docs/ai-act.md) | Clasificación orientativa AI Act |
-| [AGENTS.md](AGENTS.md) | Guía breve para agentes y comandos del repo |
