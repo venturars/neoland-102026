@@ -5,7 +5,7 @@ Asistente personal para la búsqueda de empleo en IA: guarda las ofertas que mej
 | | |
 | --- | --- |
 | Repositorio | [github.com/maria-osi/job-helper](https://github.com/maria-osi/job-helper) |
-| Vídeo de la presentación | [VÍDEO: pegar aquí el enlace](#) |
+| Vídeo de la presentación | [youtu.be/h6NdGAAqfaA](https://youtu.be/h6NdGAAqfaA) |
 
 ## El problema
 
