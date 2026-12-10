@@ -32,7 +32,7 @@ Elijo una oferta del catálogo y genera mi CV y mi carta adaptados a ella, en La
 
 1. **Elegir.** El notebook lista las ofertas que superan mi umbral de encaje y escribo el identificador de una.
 2. **Redactar.** Groq recibe la oferta, el cuerpo de mi CV maestro y mi perfil, y devuelve texto estructurado, nunca LaTeX. Una segunda llamada revisa el borrador contra mis reglas de estilo.
-3. **Validar.** El código rechaza el texto si trae años o cifras que no están en mi CV maestro, mi perfil o los hechos fijados. El modelo no puede inventar logros.
+3. **Validar.** El código rechaza el texto si trae años o cifras que no están en mi CV maestro, mi perfil o los hechos fijados. Ese control es de código y solo cubre años y cifras. Para lo demás (tecnologías, cargos, datos de la empresa) el modelo recibe un límite explícito de lo que puede afirmar, y la segunda llamada de revisión lo comprueba, pero no hay una validación en código: por eso reviso los documentos antes de enviarlos.
 4. **Montar.** El código rellena mis plantillas `.tex`. Mi email y mi teléfono se sustituyen en local y nunca pasan por el modelo.
 5. **Aprender mi voz.** Edito los `.tex` y la última celda guarda el par (borrador, versión final). En las siguientes preparaciones, esas correcciones van como ejemplos de mi estilo.
 
