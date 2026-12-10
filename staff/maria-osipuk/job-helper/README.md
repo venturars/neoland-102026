@@ -60,7 +60,7 @@ Resultado en `output/<id>/`: `cv.tex`, `cover_letter.tex` y sus borradores.
 Es un proyecto con datos personales reales, así que los límites están escritos en la [constitución](https://github.com/maria-osi/job-helper/blob/main/docs/CONSTITUTION.md):
 
 - Mi perfil, mi CV, los criterios y los documentos generados viven solo en mi ordenador y fuera de git.
-- Groq es el único servicio externo que recibe datos, y solo los campos que cada función necesita. El chat nunca envía descripciones, URL ni el perfil. El CV y la carta nunca envían mi email, mi teléfono ni la cabecera del CV.
+- En el chat y en el CV, Groq es el único servicio externo que recibe datos, y solo los campos que cada función necesita. El chat nunca envía descripciones, URL ni el perfil. El CV y la carta nunca envían mi email, mi teléfono ni la cabecera del CV.
 - Ningún secreto ni dato personal aparece en logs ni en mensajes de error.
 - El repositorio guarda solo plantillas con datos ficticios.
 
