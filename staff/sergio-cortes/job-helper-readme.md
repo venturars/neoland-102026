@@ -4,6 +4,11 @@ Shortlist diaria de ofertas de LinkedIn, local y con coste cero. Lee las ofertas
 
 Repositorio: [sergiocortessat/job-helper](https://github.com/sergiocortessat/job-helper).
 
+## Vídeos
+
+- [job-helper-tailoring](https://youtu.be/sYn7ct68ouc): adaptación del CV y de la carta a una oferta.
+- [job-helper-daily run](https://youtu.be/JcfyQnU9wD8): ejecución del día y obtención de la shortlist.
+
 ## Problema que resuelve
 
 Buscar trabajo en LinkedIn consume horas: leer ofertas que no encajan y descartarlas a mano. job-helper automatiza la lectura y el filtrado, y deja una puntuación con motivos que se pueden comprobar en el texto de la oferta. La persona decide a qué ofertas postula.
@@ -56,7 +61,7 @@ mkdir -p config
 cp templates/profile.example.md config/profile.md
 cp templates/criteria.example.yaml config/criteria.yaml
 scripts/start-chrome.sh
-uv run jupyter lab
+uv run job-helper
 ```
 
 Antes de lanzar el día, inicia sesión en LinkedIn a mano en la ventana de Chrome que abre `scripts/start-chrome.sh`, con la interfaz en inglés. La puesta en marcha completa está en el [README del proyecto](https://github.com/sergiocortessat/job-helper/blob/staging/README.md).
