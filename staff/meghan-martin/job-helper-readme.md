@@ -4,21 +4,15 @@ Ayuda personal para buscar trabajo en LinkedIn, en tu ordenador. Cada día propo
 
 Repositorio: [meghanmartin995/job-helper](https://github.com/meghanmartin995/job-helper), copia de [venturars/job-helper](https://github.com/venturars/job-helper).
 
-Sobre la base de Ventura añadí tres funcionalidades, cada una con su issue y su pull request revisada por Raúl y Sergio:
+## Vídeo
 
-- [#7](https://github.com/meghanmartin995/job-helper/pull/7): salario ofrecido y antigüedad de cada oferta.
-- [#9](https://github.com/meghanmartin995/job-helper/pull/9): CV y carta de presentación adaptados a cada oferta.
-- [#11](https://github.com/meghanmartin995/job-helper/pull/11): elegir para qué ofertas se genera el CV y para cuáles la carta, y marcar ofertas como vistas o descartadas.
-
-## Vídeos
-
-**Salario y antigüedad en ofertas reales.** La app abre ofertas de LinkedIn y muestra lo que lee de cada una. El salario de la lista «Más empleos» pertenece a otra oferta y se ignora.
-
-https://github.com/user-attachments/assets/e8cf1695-bfb9-473d-9196-801983fd81fc
-
-**La misma lectura desde Jupyter.** Un notebook abre cuatro ofertas reales y muestra el salario y la antigüedad que lee la app.
+**Cómo funciona, desde Jupyter.** Un notebook abre cuatro ofertas reales de LinkedIn en el Chrome de la app y muestra lo que lee de cada una: el salario ofrecido y cuándo se publicó. El salario de la lista «Más empleos» pertenece a otra oferta y se ignora.
 
 https://github.com/user-attachments/assets/8de3ee6c-2e10-498d-b894-e2da1826b31c
+
+**La misma lectura desde la terminal.**
+
+https://github.com/user-attachments/assets/e8cf1695-bfb9-473d-9196-801983fd81fc
 
 ## Problema que resuelve
 
