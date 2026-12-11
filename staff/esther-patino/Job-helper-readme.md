@@ -6,7 +6,7 @@
 No hay comando CLI empaquetado: el uso habitual es el notebook Jupyter o llamadas Python a `build_app()` (ver inicio rápido).
 
 ## Enlaces
-Youtube: https://www.youtube.com/watch?v=ZoIhChXLYHE
+Youtube: https://youtu.be/TNlfWdFSZNQ
 Repositorio: https://github.com/Esther-ps/Job-Helper
 
 ## Qué problema resuelve
