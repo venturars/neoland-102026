@@ -21,7 +21,7 @@ Quería hacer ese recorrido desde un sitio y poder ver por qué una oferta me sa
 5. **Registrar mi decisión.** Marco las ofertas a las que ya apliqué o que no me interesan. Las marcas se guardan en SQLite y se tienen en cuenta al recomendar ofertas.
 6. **Consultar ofertas parecidas.** Con la memoria opcional puedo ver ofertas similares que ya marqué.
 
-<!-- Añadir aquí el enlace al vídeo de apoyo de Ella. -->
+[Vídeo de apoyo · Demostración de Job Helper](https://youtu.be/AYwMD1ZxUHA)
 
 ---
 
