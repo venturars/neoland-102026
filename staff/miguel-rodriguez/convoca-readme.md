@@ -17,7 +17,7 @@ También agregué «Borrar los datos de esta persona», que borra el contacto, s
 
 | Requisito | Dónde verlo |
 | --- | --- |
-| Delivery workflow | [44 issues cerradas](https://github.com/mglnglxx/convoca-neoland/issues?q=is%3Aissue+is%3Aclosed), cada una con su pull request |
+| Delivery workflow | [Más de 40 issues cerradas](https://github.com/mglnglxx/convoca-neoland/issues?q=is%3Aissue+is%3Aclosed), cada una con su pull request |
 | Frontend | `src/web`, en React |
 | API y base de datos | `src/server`, con Hono y Postgres |
 | IA | `src/server/profile.ts`, con Claude Haiku 5.5 |
