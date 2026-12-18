@@ -2,7 +2,7 @@
 
 Ayuda personal para buscar trabajo en LinkedIn, en tu ordenador. Cada día propone hasta 5 ofertas que encajan con tu perfil, explica su nota y, si quieres, redacta una carta y un CV para la oferta que eliges con un modelo de IA local.
 
-Repositorio: [Dietor878/job-helper](https://github.com/Dietor878/job-helper), a partir de [venturars/job-helper](https://github.com/venturars/job-helper). Este resumen describe la versión que uso en local: el panel, el menú de consola y la carta y el CV todavía no están en el repositorio publicado.
+Repositorio: [Dietor878/job-helper](https://github.com/Dietor878/job-helper), a partir de [venturars/job-helper](https://github.com/venturars/job-helper).
 
 ## Vídeo
 
