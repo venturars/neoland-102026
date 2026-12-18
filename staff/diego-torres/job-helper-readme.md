@@ -4,6 +4,12 @@ Ayuda personal para buscar trabajo en LinkedIn, en tu ordenador. Cada día propo
 
 Repositorio: [Dietor878/job-helper](https://github.com/Dietor878/job-helper), a partir de [venturars/job-helper](https://github.com/venturars/job-helper). Este resumen describe la versión que uso en local: el panel, el menú de consola y la carta y el CV todavía no están en el repositorio publicado.
 
+## Vídeo
+
+Demostración de 70 s, desde Windows: `job-helper.cmd` prepara el proyecto y abre el panel, el panel muestra la oferta que supera el umbral con sus seis notas y la tabla de ofertas guardadas, y «Buscar ofertas» abre el Chrome de job-helper, que busca en LinkedIn y aplica la ubicación, la fecha y el nivel de experiencia.
+
+https://github.com/user-attachments/assets/2e142577-5d4b-463b-b844-bca2224dcb23
+
 ## Problema que resuelve
 
 Buscar trabajo en LinkedIn lleva horas: leer ofertas que no encajan, volver a ver las mismas y reescribir el CV y la carta para cada una. job-helper lee las ofertas, las puntúa con tus criterios y te deja una lista corta. Tú decides, revisas y envías.
