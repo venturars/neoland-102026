@@ -10,6 +10,8 @@ Demostración de 70 s, desde Windows: `job-helper.cmd` prepara el proyecto y abr
 
 https://github.com/user-attachments/assets/2e142577-5d4b-463b-b844-bca2224dcb23
 
+También en YouTube: [youtu.be/QoGETMm4nqM](https://youtu.be/QoGETMm4nqM).
+
 ## Problema que resuelve
 
 Buscar trabajo en LinkedIn lleva horas: leer ofertas que no encajan, volver a ver las mismas y reescribir el CV y la carta para cada una. job-helper lee las ofertas, las puntúa con tus criterios y te deja una lista corta. Tú decides, revisas y envías.
