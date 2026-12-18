@@ -4,6 +4,8 @@ Ayuda personal para buscar trabajo en LinkedIn. Busca ofertas, descarta las que 
 
 Repositorio: [SergioMoras/job-helper](https://github.com/SergioMoras/job-helper) (privado), a partir de [venturars/job-helper](https://github.com/venturars/job-helper).
 
+Vídeo de presentación: [YouTube](https://youtu.be/PWLh3teUADo)
+
 ## Problema que resuelve
 
 Las ofertas de mi sector aparecen con títulos muy distintos, y muchas no encajan por el nivel, los viajes o la ubicación. Leerlas una a una y preparar cada candidatura lleva horas.
@@ -39,7 +41,7 @@ Arquitectura en capas en `src/job_helper/`:
 | Infraestructura | Chrome y LinkedIn, ficheros y SQLite, Ollama y la memoria. |
 | Bootstrap | Une las piezas para el notebook. |
 
-`uv run lint-imports` comprueba seis contratos entre las capas.
+`uv run lint-imports` comprueba siete contratos entre las capas.
 
 ## Stack
 
@@ -58,7 +60,7 @@ Arquitectura en capas en `src/job_helper/`:
 
 ## Verificación
 
-- Pasan 2564 tests, Ruff y los seis contratos.
+- Pasan 2587 tests, Ruff y los siete contratos.
 - Las notas están contrastadas con el texto de 47 anuncios reales.
 - La búsqueda, la lista, la decisión y los PDF están probados con ofertas reales de LinkedIn.
 
